@@ -12,7 +12,8 @@ const App = () => {
       element: <Layout />,
       errorElement: <ErrorPage />,
       children: [
-        { index: true, element: <Login />}
+        { index: true, element: <Splash />},
+        { path: 'auth', element: <Login /> },
       ],
     },
   ]);
